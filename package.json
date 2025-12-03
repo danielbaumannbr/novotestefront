@@ -1,0 +1,12 @@
+{
+  "name": "novotestefront",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "mocha"
+  },
+  "devDependencies": {
+    "mocha": "^10.2.0",
+    "chai": "^5.0.0"
+  }
+}
